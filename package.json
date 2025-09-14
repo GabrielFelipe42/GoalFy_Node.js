@@ -1,0 +1,16 @@
+{
+  "name": "goalfy-fullstack-test",
+  "version": "1.0.0",
+  "description": "Teste para vaga de Desenvolvedor Full Stack - Goalfy",
+  "main": "index.js",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "build:frontend": "cd frontend && npm run build",
+    "start:backend": "cd backend && npm start"
+  },
+  "keywords": ["goalfy", "fullstack", "test", "react", "nodejs"],
+  "author": "Gabriel",
+  "license": "MIT"
+}
